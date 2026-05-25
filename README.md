@@ -57,7 +57,12 @@ The project provides visual and statistical analysis of unemployment trends acro
 
 ---
 
-## GitHub Repository
-Project submitted through GitHub repository as per submission instructions.
+## Output Screenshot
+
+![Screenshot](ScreenShot1_Task2.png)
+![Screenshot](ScreenShot2_Task2.png)
+![Screenshot](ScreenShot3_Task2.png)
+![Screenshot](ScreenShot4_Task2.png)
+![Screenshot](ScreenShot5_Task2.png)
 
 ---
